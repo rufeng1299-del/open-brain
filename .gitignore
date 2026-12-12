@@ -1,0 +1,7 @@
+# 私有真源，绝不上传
+_private_DO_NOT_UPLOAD/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.tmp
